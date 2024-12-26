@@ -1,1 +1,1 @@
-Welcome to the graphic_editor_project wiki!
+Тут будут храниться текстовые markdown файлы.
